@@ -1,4 +1,4 @@
-# Hi there, I'm Akshat Raj! 👋
+# Hi there, I'm Akshat Raj!
 
 I am a 2nd-year undergraduate student based in **Bangalore**. 
 
@@ -17,8 +17,10 @@ My primary focus is **Machine Learning Systems** and **Data Structures & Algorit
 </p>
 
 ### GitHub Stats
-![Akshat's Stats](https://github-readme-stats.vercel.app/api?username=Akshat-Raj&show_icons=true&theme=radical&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Akshat-Raj&layout=compact&theme=radical&hide_border=true)
+<p align="left">
+  <img src="https://github-stats-extended.vercel.app/api?username=Akshat-Raj&show_icons=true&theme=radical&hide_border=true" alt="Akshat's Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Akshat-Raj&layout=compact&theme=radical&hide_border=true" alt="Top Langs" />
+</p>
 
 ### Connect
 * **Problem Solving:** Active on [LeetCode](https://leetcode.com/u/FLzyoCR6KG/).
