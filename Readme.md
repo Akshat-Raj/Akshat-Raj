@@ -1,28 +1,26 @@
-# Hi there, I'm Akshat Raj!
+# Hey, I'm Akshat.
 
-I am a 2nd-year undergraduate student based in **Bangalore**. 
+I'm an engineering student based in Bangalore, interested in backend engineering, ML systems, and building things from first principles.
 
-My primary focus is **Machine Learning Systems** and **Data Structures & Algorithms (DSA)**. I enjoy understanding how tools work by building them from scratch.
+Previously a research intern at IIT Patna, and attended the ACM AI Summer School '26 at IISc.
 
----
+### What I'm working on
 
-### Current Focus
-* **Open Source:** Actively contributing to open-source projects.
-* **Learning:** Deepening my knowledge through practical implementation and open-source contributions.
+- LLM agent orchestration and evaluation harnesses
+- Backend architecture and cloud infrastructure
+- Machine learning systems and reinforcement learning environments
+- Open-source contributions to scientific computing and ML infrastructure
 
-### Tech Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/Languages-C%2B%2B%20%7C%20Python-blue?style=for-the-badge" alt="Languages" />
-  <img src="https://img.shields.io/badge/Tools-Git%20%7C%20Linux%20%7C%20Vim-lightgrey?style=for-the-badge" alt="Tools" />
-</p>
+### Selected projects
 
-### GitHub Stats
-<p align="left">
-  <img src="https://github-stats-extended.vercel.app/api?username=Akshat-Raj&show_icons=true&theme=radical&hide_border=true" alt="Akshat's Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Akshat-Raj&layout=compact&theme=radical&hide_border=true" alt="Top Langs" />
-</p>
+- **[drone-env](https://github.com/Akshat-Raj/drone-env)** — Reinforcement learning environment for agent-based PID controller tuning.
+- **[ShieldCI](https://github.com/Akshat-Raj/ShieldCI)** — Local-first CI/CD security testing framework built with Rust, Docker and LLMs.
+- **[Argus](https://github.com/Akshat-Raj/Argus)** — Multi-agent software supply chain auditing framework.
 
-### Connect
-* **Problem Solving:** Active on [LeetCode](https://leetcode.com/u/FLzyoCR6KG/).
-* **LinkedIn:** Let's connect on [LinkedIn](https://www.linkedin.com/in/akshat-raj-1b7745310/).
-* **Collaboration:** I'm always open to discussing ML infrastructure and open-source development. Feel free to reach out!
+### Open source
+
+Working on contributions to Kubeflow, SymPy, KubeEdge and MDAnalysis.
+
+**Technical stack:** Python, C++, Django, FastAPI, PostgreSQL, Redis, Docker, Kubernetes and AWS.
+
+[LinkedIn](https://www.linkedin.com/in/akshat-raj-1b7745310/) · [LeetCode](https://leetcode.com/u/FLzyoCR6KG/)
