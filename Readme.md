@@ -21,6 +21,6 @@ Previously a research intern at IIT Patna, and attended the ACM AI Summer School
 
 Working on contributions to Kubeflow, SymPy, KubeEdge and MDAnalysis.
 
-**Technical stack:** Python, C++, Django, FastAPI, PostgreSQL, Redis, Docker, Kubernetes and AWS.
+**Technical stack:** Python, C++, Django, FastAPI, PostgreSQL, Redis and AWS.
 
 [LinkedIn](https://www.linkedin.com/in/akshat-raj-1b7745310/) · [LeetCode](https://leetcode.com/u/FLzyoCR6KG/)
